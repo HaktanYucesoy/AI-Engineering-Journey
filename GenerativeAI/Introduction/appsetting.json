@@ -1,0 +1,8 @@
+{
+  "Ollama": {
+    "Model": "phi4-mini",
+    "Host": "localhost",
+    "Port": 11434
+
+  }
+}

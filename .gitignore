@@ -1,0 +1,9 @@
+﻿################################################################################
+# Bu .gitignore dosyası Microsoft(R) Visual Studio tarafından otomatik olarak oluşturulmuştur.
+################################################################################
+
+/GenerativeAI/.vs/GenerativeAI.slnx
+/GenerativeAI/Core/bin/Debug/net10.0
+/GenerativeAI/Core/obj
+/GenerativeAI/Introduction/bin/Debug/net10.0
+/GenerativeAI/Introduction/obj
